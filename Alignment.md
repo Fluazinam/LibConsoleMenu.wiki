@@ -147,5 +147,4 @@ Continue with [Headers & Tooltips](Headers-and-Tooltips): section titles and hel
 
 - [Options](Options)
 - [Menu](Menu)
-- [Submenus](Submenus)
 - [Headers & Tooltips](Headers-and-Tooltips)

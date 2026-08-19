@@ -101,5 +101,5 @@ Continue with [Options](Options): every control type and the fields each one acc
 ## Related
 
 * [Getting Started](Getting-Started)
-* [Options (Part 2)](Options2): submenu layout, per-row `align`, page `childrenAlign`
+* [Options](Options): control types, including submenu layout
 * [Behaviour](Behaviour)
