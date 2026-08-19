@@ -1,31 +1,32 @@
 # LibConsoleMenu Wiki
 
-Welcome. This wiki is for **addon authors** who want console settings menus in Elder Scrolls Online.
-
-LibConsoleMenu (LCM) builds gamepad-friendly option panels and injects them under the console **Add-ons** menu. Players open your panel from there; you register controls with a LibAddonMenu-style options table.
+Welcome. This wiki is for **addon authors** who want console option menus in Elder Scrolls Online.
 
 ## What LCM is
 
-- Console-only (`IsConsoleUI()`). It does not provide a keyboard/PC settings UI.
-- A library (`## IsLibrary: true`) your addon depends on via `## ConsoleDependsOn: LibConsoleMenu`.
-- Nested submenus, native-style headers, toggles, sliders, dropdowns, checklists, and more.
+**LibConsoleMenu (LCM)** is a library for building gamepad option menus for addons on console. You describe your options in a LibAddonMenu-style table; LCM turns them into a native-style menu with nested pages.
+
+In practice:
+- **Console-only** (`IsConsoleUI()`); it does not provide a keyboard/PC gamepad UI.
+- **Library-based** (`## IsLibrary: true`); addons depend on it via `## ConsoleDependsOn: LibConsoleMenu`.
+- **Native-style menus** with nested submenus, headers, toggles, sliders, dropdowns, checklists, and more.
 
 ## Requirements
 
-- ESO console / gamepad UI
-- Your addon’s `.addon` (or TOC) declares a console dependency on LibConsoleMenu
-- Registration only runs when `IsConsoleUI()` is true
+- Elder Scrolls Online on console (Xbox / PlayStation)
+- Your addon’s `.addon` declares a console dependency on LibConsoleMenu
 
 ## Start here
 
-1. **[Getting Started](Getting-Started)**: minimal panel + options
-2. **[Panel Options](Panel-Options)**: `RegisterAddonPanel` fields
-3. **[Controls](Controls)**: control types and fields
-4. **[Alignment](Alignment)**: `align` / `indent`
-5. **[Submenus](Submenus)**: nesting, chips, icons
-6. **[Headers & Tooltips](Headers-and-Tooltips)**: section titles and help text
-7. **[Defaults / Refresh / Disabled](Defaults-Refresh-Disabled)**: defaults, live refresh, locking rows
-8. **[FAQ](FAQ)**: common questions
+Read these in order if you are new:
+
+1. [**Getting Started**](Getting-Started): build your first menu from start to finish
+2. [**Menu**](Menu): configure your menu and how it appears to players
+3. [**Options**](Options): add controls and configure their behavior
+4. [**Alignment**](Alignment): control how menu content is positioned
+5. [**Headers & Tooltips**](Headers-and-Tooltips): add structure and helpful information to your menu
+6. [**Behaviour**](Behaviour): control defaults, refreshing, and when options are available
+7. [**FAQ**](FAQ): answers to common questions
 
 ## Demo
 
@@ -33,6 +34,10 @@ LibConsoleMenu (LCM) builds gamepad-friendly option panels and injects them unde
 
 ## What about PC?
 
-LCM is for **console** (`IsConsoleUI()`). PC gamepad preferred mode is a different gate and is **not** supported.
+LCM is for **console**. Preferring gamepad UI on PC is not the same check, and that path is **not** supported.
 
-Supporting PC gamepad later might be technically possible with little extra work for authors who already share a LAM-style options table, but it is **not** on the roadmap. Mode switching, menu injection, and packaging add real complexity, and existing PC settings libraries already cover that case well.
+A PC gamepad build could be feasible later for authors who already share a LAM-style options table, but it is not planned yet. Mode switching, menu injection, and packaging add real complexity, and existing PC menu libraries already cover keyboard and PC gamepad well.
+
+---
+
+Source of truth while offline: this `Wiki/` folder.
