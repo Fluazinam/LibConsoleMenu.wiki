@@ -37,7 +37,3 @@ Read these in order if you are new:
 LCM is for **console**. Preferring gamepad UI on PC is not the same check, and that path is **not** supported.
 
 A PC gamepad build could be feasible later for authors who already share a LAM-style options table, but it is not planned yet. Mode switching, menu injection, and packaging add real complexity, and existing PC menu libraries already cover keyboard and PC gamepad well.
-
----
-
-Source of truth while offline: this `Wiki/` folder.
