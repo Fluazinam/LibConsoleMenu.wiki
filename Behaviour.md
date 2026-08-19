@@ -182,4 +182,3 @@ Continue with [FAQ](FAQ): answers to common questions.
 
 - [Menu](Menu)
 - [Options](Options)
-- [Getting Started](Getting-Started)

@@ -139,10 +139,9 @@ For left-aligned editbox rows, only the **name** label moves. The **value box** 
 
 ## Next
 
-Continue with [Headers & Tooltips](Headers-and-Tooltips): section titles and help text on rows.
+Continue with [Headers & Tooltips](Headers-and-Tooltips): add structure and helpful information to your menu.
 
 ## Related
 
-- [Options](Options)
 - [Menu](Menu)
-- [Headers & Tooltips](Headers-and-Tooltips)
+- [Options](Options)

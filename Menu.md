@@ -61,43 +61,29 @@ category = "misc"
 
 Accepted values:
 
-| Icon | Category |
-| --- | --- |
-| ![LIBRARIES](images/icons/categories/gp_mod_listing_category_libraries.png) | `LIBRARIES` |
-| ![MAIL](images/icons/categories/gp_mod_listing_category_mail.png) | `MAIL` |
-| ![COMBAT](images/icons/categories/gp_mod_listing_category_combat.png) | `COMBAT` |
-| ![CHAT](images/icons/categories/gp_mod_listing_category_chat.png) | `CHAT` |
-| ![MISC](images/icons/categories/gp_mod_listing_category_misc.png) | `MISC` |
-| ![ABILITY_BAR](images/icons/categories/gp_mod_listing_category_abilitybar.png) | `ABILITY_BAR` |
-| ![GUILD_TRADERS_AND_VENDORS](images/icons/categories/gp_mod_listing_category_guildtradersandvendors.png) | `GUILD_TRADERS_AND_VENDORS` |
-| ![BANK_AND_INVENTORY](images/icons/categories/gp_mod_listing_category_bankandinventory.png) | `BANK_AND_INVENTORY` |
-| ![BUFFS_AND_DEBUFFS](images/icons/categories/gp_mod_listing_category_buffsanddebuffs.png) | `BUFFS_AND_DEBUFFS` |
-| ![CAST_BARS_AND_COOLDOWNS](images/icons/categories/gp_mod_listing_category_castbarsandcooldowns.png) | `CAST_BARS_AND_COOLDOWNS` |
-| ![CHARACTER_PROGRESSION](images/icons/categories/gp_mod_listing_category_characterprogression.png) | `CHARACTER_PROGRESSION` |
-| ![CRAFTING](images/icons/categories/gp_mod_listing_category_crafting.png) | `CRAFTING` |
-| ![DATA](images/icons/categories/gp_mod_listing_category_data.png) | `DATA` |
-| ![UI_GRAPHICS](images/icons/categories/gp_mod_listing_category_uigraphics.png) | `UI_GRAPHICS` |
-| ![SOCIAL](images/icons/categories/gp_mod_listing_category_social.png) | `SOCIAL` |
-| ![HOUSING](images/icons/categories/gp_mod_listing_category_housing.png) | `HOUSING` |
-| ![INFO_AND_PLUGIN_BARS](images/icons/categories/gp_mod_listing_category_infoandpluginbars.png) | `INFO_AND_PLUGIN_BARS` |
-| ![MAP_AND_COMPASS](images/icons/categories/gp_mod_listing_category_mapandcompass.png) | `MAP_AND_COMPASS` |
-| ![PVP](images/icons/categories/gp_mod_listing_category_pvp.png) | `PVP` |
-| ![ROLEPLAY](images/icons/categories/gp_mod_listing_category_roleplay.png) | `ROLEPLAY` |
-| ![TOOLTIP](images/icons/categories/gp_mod_listing_category_tooltip.png) | `TOOLTIP` |
-| ![TRIALS](images/icons/categories/gp_mod_listing_category_trials.png) | `TRIALS` |
-| ![UNIT_FRAMES](images/icons/categories/gp_mod_listing_category_unitframes.png) | `UNIT_FRAMES` |
-| ![UTILITY](images/icons/categories/gp_mod_listing_category_utility.png) | `UTILITY` |
-| ![BETA](images/icons/categories/gp_mod_listing_category_beta.png) | `BETA` |
-| ![PLUGINS_AND_PATCHES](images/icons/categories/gp_mod_listing_category_pluginsandpatches.png) | `PLUGINS_AND_PATCHES` |
+| Icon | Category | Icon | Category |
+| --- | --- | --- | --- |
+| ![LIBRARIES](images/icons/categories/gp_mod_listing_category_libraries.png) | `LIBRARIES` | ![MAIL](images/icons/categories/gp_mod_listing_category_mail.png) | `MAIL` |
+| ![COMBAT](images/icons/categories/gp_mod_listing_category_combat.png) | `COMBAT` | ![CHAT](images/icons/categories/gp_mod_listing_category_chat.png) | `CHAT` |
+| ![MISC](images/icons/categories/gp_mod_listing_category_misc.png) | `MISC` | ![ABILITY_BAR](images/icons/categories/gp_mod_listing_category_abilitybar.png) | `ABILITY_BAR` |
+| ![GUILD_TRADERS_AND_VENDORS](images/icons/categories/gp_mod_listing_category_guildtradersandvendors.png) | `GUILD_TRADERS_AND_VENDORS` | ![BANK_AND_INVENTORY](images/icons/categories/gp_mod_listing_category_bankandinventory.png) | `BANK_AND_INVENTORY` |
+| ![BUFFS_AND_DEBUFFS](images/icons/categories/gp_mod_listing_category_buffsanddebuffs.png) | `BUFFS_AND_DEBUFFS` | ![CAST_BARS_AND_COOLDOWNS](images/icons/categories/gp_mod_listing_category_castbarsandcooldowns.png) | `CAST_BARS_AND_COOLDOWNS` |
+| ![CHARACTER_PROGRESSION](images/icons/categories/gp_mod_listing_category_characterprogression.png) | `CHARACTER_PROGRESSION` | ![CRAFTING](images/icons/categories/gp_mod_listing_category_crafting.png) | `CRAFTING` |
+| ![DATA](images/icons/categories/gp_mod_listing_category_data.png) | `DATA` | ![UI_GRAPHICS](images/icons/categories/gp_mod_listing_category_uigraphics.png) | `UI_GRAPHICS` |
+| ![SOCIAL](images/icons/categories/gp_mod_listing_category_social.png) | `SOCIAL` | ![HOUSING](images/icons/categories/gp_mod_listing_category_housing.png) | `HOUSING` |
+| ![INFO_AND_PLUGIN_BARS](images/icons/categories/gp_mod_listing_category_infoandpluginbars.png) | `INFO_AND_PLUGIN_BARS` | ![MAP_AND_COMPASS](images/icons/categories/gp_mod_listing_category_mapandcompass.png) | `MAP_AND_COMPASS` |
+| ![PVP](images/icons/categories/gp_mod_listing_category_pvp.png) | `PVP` | ![ROLEPLAY](images/icons/categories/gp_mod_listing_category_roleplay.png) | `ROLEPLAY` |
+| ![TOOLTIP](images/icons/categories/gp_mod_listing_category_tooltip.png) | `TOOLTIP` | ![TRIALS](images/icons/categories/gp_mod_listing_category_trials.png) | `TRIALS` |
+| ![UNIT_FRAMES](images/icons/categories/gp_mod_listing_category_unitframes.png) | `UNIT_FRAMES` | ![UTILITY](images/icons/categories/gp_mod_listing_category_utility.png) | `UTILITY` |
+| ![BETA](images/icons/categories/gp_mod_listing_category_beta.png) | `BETA` | ![PLUGINS_AND_PATCHES](images/icons/categories/gp_mod_listing_category_pluginsandpatches.png) | `PLUGINS_AND_PATCHES` |
 
 Unknown or missing categories use the collections fallback icon.
 
 ## Next
 
-Continue with [Options](Options): every control type and the fields each one accepts.
+Continue with [Options](Options): add controls and configure their behavior.
 
 ## Related
 
 * [Getting Started](Getting-Started)
-* [Options](Options): control types, including submenu layout
 * [Behaviour](Behaviour)

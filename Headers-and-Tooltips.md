@@ -114,9 +114,8 @@ A former `description` / label control was removed for this reason.
 
 ## Next
 
-Continue with [Behaviour](Behaviour): page Defaults, full Reset, live refresh, and disabling rows.
+Continue with [Behaviour](Behaviour): control defaults, refreshing, and when options are available.
 
 ## Related
 
-- [Alignment](Alignment): header alignment
 - [Options](Options)

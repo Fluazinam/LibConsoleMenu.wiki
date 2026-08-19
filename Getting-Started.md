@@ -109,4 +109,4 @@ The main menu header shows **title** + **version**. After opening a submenu, its
 
 ## Next
 
-Continue with [Menu](Menu): configure your menu and how it appears to players
+Continue with [Menu](Menu): configure your menu and how it appears to players.
