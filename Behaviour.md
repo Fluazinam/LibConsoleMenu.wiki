@@ -1,7 +1,7 @@
 LCM provides three behaviours that affect how options work after a menu has been created:
 
 - **Page Defaults** reset controls on the current page.
-- **Full Reset** lets the addon reset its entire saved state.
+- **Full Reset** lets the add-on reset its entire saved state.
 - **Refresh** keeps other rows synchronized after a change.
 - **Disabled** controls whether a row can currently be changed.
 
@@ -41,16 +41,16 @@ Buttons do not have a `default`.
 
 ## Full Reset
 
-The full-addon Reset button is **disabled by default**. Enable it with `enableReset = true` and provide a `resetFunc`.
+The full add-on Reset button is **disabled by default**. Enable it with `enableReset = true` and provide a `resetFunc`.
 
-Unlike Page Defaults, Full Reset is intended to restore the **entire addon**, including saved variables and state that is not represented by menu controls.
+Unlike Page Defaults, Full Reset is intended to restore the **entire add-on**, including saved variables and state that is not represented by menu controls.
 
 The Reset button appears on the **root page only**. When the player confirms it:
 
 1. LCM calls `resetFunc`.
 2. LCM rebuilds the list so controls read their updated values through `getFunc`.
 
-LCM does not walk the controls or call their `setFunc`s during a Full Reset. Your `resetFunc` is responsible for restoring the addon's saved variables and any other state.
+LCM does not walk the controls or call their `setFunc`s during a Full Reset. Your `resetFunc` is responsible for restoring the add-on's saved variables and any other state.
 
 A common pattern is to keep one `defaults` table and use it for both your saved variables and the controls' `default` values:
 
@@ -112,9 +112,9 @@ When a default value is a table, copy it rather than assigning the table itself.
 
 Page Defaults is designed to reset the controls on one page by calling their individual `setFunc`s.
 
-A full addon reset often needs to restore many saved variables at once, as well as state that does not belong to a menu control. `resetFunc` gives the addon one place to perform that bulk reset.
+A full add-on reset often needs to restore many saved variables at once, as well as state that does not belong to a menu control. `resetFunc` gives the add-on one place to perform that bulk reset.
 
-Because LCM cannot know how an addon stores or applies its state, `enableReset` defaults to `false` and a `resetFunc` is required when Full Reset is enabled.
+Because LCM cannot know how an add-on stores or applies its state, `enableReset` defaults to `false` and a `resetFunc` is required when Full Reset is enabled.
 
 ## Refresh
 

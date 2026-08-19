@@ -1,8 +1,8 @@
-Build a minimal addon menu from scratch, step by step.
+Build a minimal add-on menu from scratch, step by step.
 
 ## 1. Manifest dependency
 
-In your addon’s `.addon` manifest:
+In your add-on’s `.addon` manifest:
 
 ```
 ## ConsoleDependsOn: LibConsoleMenu
@@ -16,7 +16,7 @@ You can also specify a minimum library version:
 
 ## 2. Ensure the library loaded
 
-Initialize your menu after your addon has loaded. The exact initialization pattern is up to your addon; the following is a typical ESO pattern:
+Initialize your menu after your add-on has loaded. The exact initialization pattern is up to your add-on; the following is a typical ESO pattern:
 
 ```lua
 EVENT_MANAGER:RegisterForEvent(MyAddon.name, EVENT_ADD_ON_LOADED, function(_, name)
@@ -34,11 +34,11 @@ EVENT_MANAGER:RegisterForEvent(MyAddon.name, EVENT_ADD_ON_LOADED, function(_, na
 end)
 ```
 
-LCM only creates console menus, so an extra `IsConsoleUI()` check is optional. A console-only addon may still want it to prevent the rest of its initialization from running on PC.
+LCM only creates console menus, so an extra `IsConsoleUI()` check is optional. A console-only add-on may still want it to prevent the rest of its initialization from running on PC.
 
 ## 3. Create the menu
 
-Pass the menu a stable, unique ID as the first argument. Use your addon name or folder ID rather than the display title. The `title` field is what players see. 
+Pass the menu a stable, unique ID as the first argument. Use your add-on name or folder ID rather than the display title. The `title` field is what players see.
 
 ```lua
 local menu = LCM:CreateAddonMenu(MyAddon.name, {

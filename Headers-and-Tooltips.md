@@ -79,7 +79,7 @@ For example, a control can provide general information about the setting:
 {
 	type = "dropdown",
 	name = "Theme",
-	tooltip = "Choose the appearance used by the addon.",
+	tooltip = "Choose the appearance used by the add-on.",
 	choices = {
 		{
 			name = "Dark",

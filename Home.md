@@ -1,18 +1,18 @@
-Welcome. This wiki is for **addon authors** who want console option menus in Elder Scrolls Online.
+Welcome. This wiki is for **add-on authors** who want console option menus in Elder Scrolls Online.
 
 ## What LCM is
 
-**LibConsoleMenu (LCM)** is a library for building gamepad option menus for addons on console. You describe your options in a LibAddonMenu-style table; LCM turns them into a native-style menu with nested pages.
+**LibConsoleMenu (LCM)** is a library for building gamepad option menus for add-ons on console. You describe your options in a LibAddonMenu-style table; LCM turns them into a native-style menu with nested pages.
 
 In practice:
 - **Console-only** (`IsConsoleUI()`); it does not provide a keyboard/PC gamepad UI.
-- **Library-based** (`## IsLibrary: true`); addons depend on it via `## ConsoleDependsOn: LibConsoleMenu`.
+- **Library-based** (`## IsLibrary: true`); add-ons depend on it via `## ConsoleDependsOn: LibConsoleMenu`.
 - **Native-style menus** with nested submenus, headers, toggles, sliders, dropdowns, checklists, and more.
 
 ## Requirements
 
 - Elder Scrolls Online on console (Xbox / PlayStation)
-- Your addon’s `.addon` declares a console dependency on LibConsoleMenu
+- Your add-on’s `.addon` declares a console dependency on LibConsoleMenu
 
 ## Start here
 

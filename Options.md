@@ -449,7 +449,7 @@ Submenu rows follow the same precedence as other controls: explicit `align` on t
 
 | Depth | Header title | Subtitle |
 |---|---|---|
-| Root panel | Addon `name` | `version` |
+| Root panel | Add-on `name` | `version` |
 | Inside a submenu | That submenu's `name` | (none) |
 
 Example:

@@ -1,6 +1,6 @@
 `LibConsoleMenu:CreateAddonMenu(menuId, menuData)` creates a menu and returns an `AddonMenu` handle.
 
-Pass a stable, unique string as `menuId`. Use your addon name or folder ID rather than the display title.
+Pass a stable, unique string as `menuId`. Use your add-on name or folder ID rather than the display title.
 
 Add options with `menu:AddOptions(optionsTable)`. You can call it again later to append more options. See [Options](Options).
 
@@ -13,11 +13,11 @@ Add options with `menu:AddOptions(optionsTable)`. You can call it again later to
 | `version` | string / number | `nil` | Shown as the root page **subtitle**. For example `"1.2.0"`. |
 | `category` | string | `nil` | Determines the icon shown for the menu in the Add-ons list. Unknown or missing values use the collections fallback icon. |
 | `enableDefaults` | boolean | `true` | Shows the **Defaults** button on pages. Resets the current page using each row's `default` value. |
-| `enableReset` | boolean | `false` | Enables the full-addon **Reset** button on the root page. Requires `resetFunc`. |
-| `resetFunc` | function | `nil` | Called by the full-addon **Reset** action. Use it to restore saved variables and live state. |
+| `enableReset` | boolean | `false` | Enables the full add-on **Reset** button on the root page. Requires `resetFunc`. |
+| `resetFunc` | function | `nil` | Called by the full add-on **Reset** action. Use it to restore saved variables and live state. |
 | `childrenAlign` | string | `nil` | Default alignment for immediate children of the root page. See [Alignment](Alignment). |
 
-`enableDefaults` and `enableReset` serve different purposes: **Defaults** resets controls on the current page, while **Reset** restores the entire addon.
+`enableDefaults` and `enableReset` serve different purposes: **Defaults** resets controls on the current page, while **Reset** restores the entire add-on.
 
 ### Refresh
 

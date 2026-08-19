@@ -28,7 +28,7 @@ The root page shows the menu `title` and `version` in its header.
 
 ## Why doesn't LCM get the version automatically?
 
-ESO exposes `AddOnVersion` through the AddOnManager API, but this is an integer used for addon dependency and load ordering. It is not the human-readable `## Version` value from your manifest.
+ESO exposes `AddOnVersion` through the AddOnManager API, but this is an integer used for add-on dependency and load ordering. It is not the human-readable `## Version` value from your manifest.
 
 Pass the version you want displayed as `menuData.version`:
 
