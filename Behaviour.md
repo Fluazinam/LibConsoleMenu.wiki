@@ -31,7 +31,7 @@ Supported `default` values:
 | --- | --- | --- |
 | Toggle | boolean | Boolean |
 | Slider | number | Number |
-| Selector / Dropdown | any | Value from the control's `choices` |
+| Selector / Dropdown | string / number | Value from the control's `choices` |
 | Checklist | table | Table of selected values |
 | Editbox | string | String |
 | Colorpicker | table | `{ r, g, b, a }` |
