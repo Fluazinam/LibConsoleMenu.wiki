@@ -1,5 +1,3 @@
-# Options
-
 Options are added with `menu:AddOptions(optionsTable)` after creating the menu. You can call `AddOptions` again later to append more rows.
 
 Each entry in the options table must have a `type` string. Nested children of `submenu` and `section` use the `options` field.

@@ -1,5 +1,3 @@
-# Behaviour
-
 LCM provides three behaviours that affect how options work after a menu has been created:
 
 - **Page Defaults** reset controls on the current page.

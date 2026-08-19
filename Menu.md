@@ -1,5 +1,3 @@
-# Menu
-
 `LibConsoleMenu:CreateAddonMenu(menuId, menuData)` creates a menu and returns an `AddonMenu` handle.
 
 Pass a stable, unique string as `menuId`. Use your addon name or folder ID rather than the display title.

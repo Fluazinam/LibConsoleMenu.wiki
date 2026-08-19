@@ -1,5 +1,3 @@
-# FAQ
-
 ## Does LCM work on PC or keyboard UI?
 
 No. LibConsoleMenu is a **console-only** library. PC keyboard and gamepad UI are not supported.

@@ -1,5 +1,3 @@
-# Headers & Tooltips
-
 Headers and tooltips add structure and context to an options menu.
 
 **Headers** divide controls into sections, while **tooltips** provide additional information when a control or choice is focused.

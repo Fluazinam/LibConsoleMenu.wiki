@@ -1,5 +1,3 @@
-# LibConsoleMenu Wiki
-
 Welcome. This wiki is for **addon authors** who want console option menus in Elder Scrolls Online.
 
 ## What LCM is

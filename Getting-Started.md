@@ -1,5 +1,3 @@
-# Getting Started
-
 Build a minimal addon menu from scratch, step by step.
 
 ## 1. Manifest dependency

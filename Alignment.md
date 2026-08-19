@@ -1,5 +1,3 @@
-# Alignment
-
 Alignment controls where labels are positioned horizontally within the menu.
 
 You can set alignment for an individual control with `align`, or provide a default for the immediate children of a menu or submenu with `childrenAlign`.
