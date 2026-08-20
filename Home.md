@@ -1,4 +1,4 @@
-Welcome. This wiki is for **add-on authors** who want console option menus in Elder Scrolls Online.
+Welcome. This wiki is for developers who want to create menus for their Elder Scrolls Online add-ons on console.
 
 ## What LCM is
 
@@ -30,7 +30,7 @@ Read these in order if you are new:
 
 **LCM Demo** (`LCMDemo`) exercises every control type and alignment mode. Use it as a living reference alongside this wiki.
 
-## What about PC?
+## PC support
 
 LCM is for **console**. Preferring gamepad UI on PC is not the same check, and that path is **not** supported.
 
