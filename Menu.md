@@ -77,7 +77,11 @@ Accepted values:
 | ![TRIALS](images/icons/categories/gp_mod_listing_category_trials.png) | `TRIALS` | ![UI_GRAPHICS](images/icons/categories/gp_mod_listing_category_uigraphics.png) | `UI_GRAPHICS` |
 | ![UNIT_FRAMES](images/icons/categories/gp_mod_listing_category_unitframes.png) | `UNIT_FRAMES` | ![UTILITY](images/icons/categories/gp_mod_listing_category_utility.png) | `UTILITY` |
 
-Unknown or missing categories use the collections fallback icon.
+Fallback when `category` is unknown or missing:
+
+| Icon | Category |
+| --- | --- |
+| ![Collections](images/icons/categories/gp_playermenu_icon_collections.png) | (fallback) |
 
 ## Next
 
