@@ -1,38 +1,10 @@
-Headers and tooltips add structure and context to an options menu.
+Sections and tooltips add structure and context to an options menu.
 
-**Headers** divide controls into sections, while **tooltips** provide additional information when a control or choice is focused.
+**Sections** divide controls into titled groups on the same page. **Tooltips** provide additional information when a control or choice is focused. The screen **header** band (title area above the list) is configured separately on the menu or submenu; see [Headers](Headers).
 
-## Headers
+## Sections
 
-Headers are section titles displayed above groups of controls. LCM provides two ways to author them; both produce the same native gamepad header in the player UI.
-
-### Standalone header
-
-Add a `header` entry directly to the options table:
-
-```lua
-{
-	type = "header",
-	name = "Performance",
-	align = "center",
-},
-{
-	type = "slider",
-	name = "Update Rate",
-	-- ...
-},
-```
-
-A `type = "header"` is **pending** until the next real control. It becomes that control's inline list header.
-
-| Field | Type | Description | Example |
-| --- | --- | --- | --- |
-| `name` | string | Header text | `"Performance"` |
-| `align` | string | Horizontal placement of the header text | `"center"`, `"leftIndent"`, or `"leftFlush"` |
-
-### Grouped section
-
-Use a `section` to group a header and its controls together:
+Use `type = "section"` to group a title with its controls on the **same page**:
 
 ```lua
 {
@@ -54,13 +26,15 @@ Use a `section` to group a header and its controls together:
 },
 ```
 
-`section` is authoring shorthand only. When the menu is registered, LCM expands it into a `header` followed by its options on the **same page**.
+| Field | Type | Description | Example |
+| --- | --- | --- | --- |
+| `name` | string | Section title shown above the first row | `"Performance"` |
+| `align` | string | Horizontal placement of the section title | `"center"`, `"leftIndent"`, or `"leftFlush"` |
+| `options` | table | Nested options; any control type is allowed. May be empty for modular split registration (title in one `AddOptions` call, rows in a later call). | See sample above |
 
 A section does not create a new page. Use a `submenu` when the controls should open on a separate page.
 
 Sections can contain other sections, and sections can also be used inside a submenu's `options`.
-
-Use `section` when keeping a group together makes the structure of the options table easier to understand. Use `header` for a flatter list.
 
 ## Tooltips
 
@@ -106,7 +80,8 @@ Native gamepad Options does not use instructional paragraphs as list entries. Wh
 
 | Need | Use |
 | --- | --- |
-| Section title | `header` or `section` |
+| Section title | `type = "section"` |
+| Intro or status under the page title | `header.messageText` (see [Headers](Headers)) |
 | Additional explanation | `tooltip` |
 | Action or status | `button`, or refreshable UI outside the options list |
 
@@ -114,8 +89,9 @@ A former `description` / label control was removed for this reason.
 
 ## Next
 
-Continue with [Behaviour](Behaviour): control defaults, refreshing, and when options are available.
+Continue with [Header](Header): customize the header above the options list.
 
 ## Related
 
 - [Options](Options)
+- [Menu](Menu)

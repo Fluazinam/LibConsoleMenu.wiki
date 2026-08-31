@@ -7,7 +7,7 @@ Welcome. This wiki is for developers who want to create menus for their Elder Sc
 In practice:
 - **Console-only** (`IsConsoleUI()`); it does not provide a keyboard/PC gamepad UI.
 - **Library-based** (`## IsLibrary: true`); add-ons depend on it via `## ConsoleDependsOn: LibConsoleMenu`.
-- **Native-style menus** with nested submenus, headers, toggles, sliders, dropdowns, checklists, and more.
+- **Native-style menus** with nested submenus, sections, toggles, sliders, dropdowns, checklists, and more.
 
 ## Requirements
 
@@ -22,9 +22,10 @@ Read these in order if you are new:
 2. [**Menu**](Menu): configure your menu and how it appears to players
 3. [**Options**](Options): add controls and configure their behavior
 4. [**Alignment**](Alignment): control how menu content is positioned
-5. [**Headers & Tooltips**](Headers-and-Tooltips): add structure and helpful information to your menu
-6. [**Behaviour**](Behaviour): control defaults, refreshing, and when options are available
-7. [**FAQ**](FAQ): answers to common questions
+5. [**Sections & Tooltips**](Sections-and-Tooltips): add structure and helpful information to your menu
+6. [**Header**](Header): customize the header above the options list
+7. [**Behaviour**](Behaviour): control defaults, refreshing, and when options are available
+8. [**FAQ**](FAQ): answers to common questions
 
 ## Demo
 

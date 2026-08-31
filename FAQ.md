@@ -53,7 +53,7 @@ Unsupported alignment values automatically fall back to `"center"`.
 
 Native gamepad Options does not use static instructional paragraphs as list entries. A non-interactive row that looks like a button can also create confusing focus behaviour.
 
-For additional information, use [Headers & Tooltips](Headers-and-Tooltips).
+For additional information, use [Sections & Tooltips](Sections-and-Tooltips).
 
 ## Next
 

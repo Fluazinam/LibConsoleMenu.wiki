@@ -16,8 +16,32 @@ Add options with `menu:AddOptions(optionsTable)`. You can call it again later to
 | `enableReset` | boolean | `false` | Enables the full add-on **Reset** button on the root page. Requires `resetFunc`. |
 | `resetFunc` | function | `nil` | Called by the full add-on **Reset** action. Use it to restore saved variables and live state. |
 | `childrenAlign` | string | `nil` | Default alignment for immediate children of the root page. See [Alignment](Alignment). |
+| `header` | table | `nil` | Configuration for the header displayed above the options list. See [Headers](Headers). |
 
 `enableDefaults` and `enableReset` serve different purposes: **Defaults** resets controls on the current page, while **Reset** restores the entire add-on.
+
+### Header
+
+The menu header is displayed above the options list. The header table lets you override its default fields and configure additional data, message text, and an optional focusable control. The same structure can be used on a submenu.
+
+```lua
+local menu = LCM:CreateAddonMenu(MyAddon.name, {
+	title = MyAddon.title,
+	version = "1.2.0",
+	header = {
+		messageText = "Configure currency options.",
+		control = {
+			type = "dropdown",
+			name = "Currency",
+			choices = { ... },
+			getFunc = function() return sv.currency end,
+			setFunc = function(value) sv.currency = value end,
+		},
+	},
+})
+```
+
+See [Header](Header) for the available fields and `header.control`.
 
 ### Refresh
 

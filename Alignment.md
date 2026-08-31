@@ -6,7 +6,7 @@ You can set alignment for an individual control with `align`, or provide a defau
 
 | Field | Set on | Default | Scope |
 | --- | --- | --- | --- |
-| `align` | Any control, including `submenu`, `header`, and `section` | `"center"` | That row only |
+| `align` | Any control, including `submenu` and `section` | `"center"` | That row only |
 | `childrenAlign` | `CreateAddonMenu` or `submenu` | none | Immediate children of that page |
 
 ## Alignment modes
@@ -113,10 +113,13 @@ LCM:CreateAddonMenu("MyAddon", {
 })
 
 {
-	type = "header",
+	type = "section",
 	name = "Diagnostics",
-	-- Overrides the page default.
+	-- Overrides the page default for the section title.
 	align = "center",
+	options = {
+		-- ...
+	},
 }
 ```
 
@@ -139,7 +142,7 @@ For left-aligned editbox rows, only the **name** label moves. The **value box** 
 
 ## Next
 
-Continue with [Headers & Tooltips](Headers-and-Tooltips): add structure and helpful information to your menu.
+Continue with [Sections & Tooltips](Sections-and-Tooltips): add structure and helpful information to your menu.
 
 ## Related
 

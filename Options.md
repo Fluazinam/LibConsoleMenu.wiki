@@ -160,16 +160,18 @@ Nameless editbox:
 
 ```lua
 {
-	type = "header",
-	name = "Invite Code"
-},
-{
-	type = "editbox",
-	getFunc = function() return sv.inviteCode end,
-	setFunc = function(value) sv.inviteCode = value end,
-	maxInputCharacters = 6,
-	textType = TEXT_TYPE_NUMERIC_UNSIGNED_INT,
-	placeholderText = "Enter code"
+	type = "section",
+	name = "Invite Code",
+	options = {
+		{
+			type = "editbox",
+			getFunc = function() return sv.inviteCode end,
+			setFunc = function(value) sv.inviteCode = value end,
+			maxInputCharacters = 6,
+			textType = TEXT_TYPE_NUMERIC_UNSIGNED_INT,
+			placeholderText = "Enter code"
+		},
+	},
 }
 ```
 
@@ -225,7 +227,7 @@ Example:
 
 ## `dropdown`
 
-Single-select ComboBox popup.
+Single-select dropdown.
 
 | Field | Type | Description | Example |
 |---|---|---|---|
@@ -264,7 +266,7 @@ Example:
 
 ## `checklist`
 
-Multi-select ComboBox.
+Multi-select dropdown.
 
 | Field | Type | Description | Example |
 |---|---|---|---|
@@ -427,6 +429,7 @@ Drill-in page containing another options table. Nesting can be multi-level (subm
 | `childrenAlign` | string | Default alignment for immediate children of this submenu page. See [Alignment](Alignment). | `nil` |
 | `onEnter` | function | Called when the submenu is opened | `function() MyAddon:OnEnterAdvanced() end` |
 | `onExit` | function | Called when the submenu is left | `function() MyAddon:OnExitAdvanced() end` |
+| `header` | table | Header for this submenu page (same shape as menu header) | `{ messageText = "..." }` |
 | `disabled` | boolean / function | Whether the option is disabled | `true` or `function() return … end` |
 
 ### Layout: center vs left
@@ -445,12 +448,14 @@ Submenu rows follow the same precedence as other controls: explicit `align` on t
 - `icon` is shown for **left-aligned** (non-centered) rows; tinted on selection.
 - Centered chip rows do not show the row icon.
 
-### Scene header while drilled in
+### Default header content
 
-| Depth | Header title | Subtitle |
+| Depth | Title | Subtitle |
 |---|---|---|
-| Root panel | Add-on `name` | `version` |
+| Root panel | Add-on `title` | `version` |
 | Inside a submenu | That submenu's `name` | (none) |
+
+Optional `header` on the submenu can add `messageText`, data pairs, or a `header.control`. See [Menu header](Header).
 
 Example:
 
@@ -479,38 +484,18 @@ Example:
 }
 ```
 
----
-
-## `header`
-
-Section title above the following controls. A header is not a focusable row by itself. See [Headers & Tooltips](Headers-and-Tooltips).
-
-| Field | Type | Description | Example |
-|---|---|---|---|
-| `name`* | string | Header text | `"General"` |
-| `align` | string | Horizontal placement of the header text | `"center"`, `"leftIndent"`, or `"leftFlush"` |
-
-Example:
-
-```lua
-{
-	type = "header",
-	name = "General",
-	align = "leftIndent"
-}
-```
 
 ---
 
 ## `section`
 
-Authoring shorthand for a titled group on the **same page**. A section expands to a `header` followed by its `options` when the menu is registered. It is not a submenu.
+Titled group of controls on the **same page**. The section title is shown above the first child row. It is not a submenu.
 
 | Field | Type | Description | Example |
 |---|---|---|---|
-| `name`* | string | Section title; becomes the header text | `"Performance"` |
-| `align` | string | Horizontal placement of the section header | `"center"`, `"leftIndent"`, or `"leftFlush"` |
-| `options`* | table | Nested options table; any control type is allowed | See sample |
+| `name`* | string | Section title | `"Performance"` |
+| `align` | string | Horizontal placement of the section title | `"center"`, `"leftIndent"`, or `"leftFlush"` |
+| `options` | table | Nested options table; any control type is allowed. May be empty for modular split registration. | See sample |
 
 Example:
 
@@ -534,11 +519,13 @@ Example:
 }
 ```
 
+See [Sections & Tooltips](Sections-and-Tooltips).
+
 ---
 
 ## Unsupported / removed
 
-There is **no** `description` or label-paragraph control. Use headers, tooltips, or buttons instead. See [Headers & Tooltips](Headers-and-Tooltips).
+- There is **no** `description` or label-paragraph control. Use sections, tooltips, `header.messageText`, or buttons instead. See [Sections & Tooltips](Sections-and-Tooltips).
 
 ## Next
 

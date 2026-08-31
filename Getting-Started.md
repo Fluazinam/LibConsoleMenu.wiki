@@ -57,38 +57,43 @@ local menu = LCM:CreateAddonMenu(MyAddon.name, {
 local sv = MyAddon.sv
 
 menu:AddOptions({
-	{ type = "header", name = "General" },
 	{
-		type = "toggle",
-		name = "Enable Features",
-		tooltip = "Master switch for demo features.",
-		getFunc = function()
-			return sv.enabled
-		end,
-		setFunc = function(value)
-			sv.enabled = value
-		end,
-		default = true,
-	},
-	{
-		type = "submenu",
-		name = "Advanced",
-		tooltip = "Opens a nested page.",
+		type = "section",
+		name = "General",
 		options = {
 			{
-				type = "slider",
-				name = "Opacity",
-				min = 0,
-				max = 100,
-				step = 1,
-				unit = "%",
+				type = "toggle",
+				name = "Enable Features",
+				tooltip = "Master switch for demo features.",
 				getFunc = function()
-					return sv.opacity
+					return sv.enabled
 				end,
 				setFunc = function(value)
-					sv.opacity = value
+					sv.enabled = value
 				end,
-				default = 80,
+				default = true,
+			},
+			{
+				type = "submenu",
+				name = "Advanced",
+				tooltip = "Opens a nested page.",
+				options = {
+					{
+						type = "slider",
+						name = "Opacity",
+						min = 0,
+						max = 100,
+						step = 1,
+						unit = "%",
+						getFunc = function()
+							return sv.opacity
+						end,
+						setFunc = function(value)
+							sv.opacity = value
+						end,
+						default = 80,
+					},
+				},
 			},
 		},
 	},
@@ -105,7 +110,7 @@ LCM adds an **Add-ons** entry to the gamepad **main menu** (above Activity Finde
 2. Open **Add-ons**
 3. Select your menu by its `title`
 
-The main menu header shows **title** + **version**. After opening a submenu, its header shows the **submenu title** only.
+The main menu header shows **title** + **version**. After opening a submenu, its header shows the **submenu title** only. Optional `header` fields can add message text or a header control; see [Headers](Headers).
 
 ## Next
 
