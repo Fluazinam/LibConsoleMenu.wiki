@@ -1,5 +1,3 @@
-# Headers
-
 Set `header` on `CreateAddonMenu` or on a `submenu` to customize the header displayed above the options list. See [Menu](Menu#header) for a short overview.
 
 The `header` table overrides selected fields in the game's `headerData`. Fields that are omitted retain their LCM defaults or remain hidden when no default is provided.
